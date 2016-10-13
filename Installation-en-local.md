@@ -12,3 +12,14 @@
 * `php artisan key:generate`
 * `php artisan config:clear`
 * `php artisan migrate:refresh --seed`
+
+## Problèmes rencontrés
+
+Warning: require(/home/vagrant/Dev/utopya/bootstrap/../vendor/autoload.php): failed to open stream: No such file or directory in /home/vagrant/Dev/utopya/bootstrap/autoload.php on line 17
+-> `composer install`
+
+[PDOException] SQLSTATE[HY000] [1045] Access denied for user 'forge'@'localhost' (using password: NO)
+-> créer le fichier .env
+
+RuntimeException in Encrypter.php line 43: The only supported ciphers are AES-128-CBC and AES-256-CBC with the correct key lengths.
+-> `php artisan key:generate` et `php artisan config:clear`
