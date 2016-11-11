@@ -6,7 +6,11 @@
 
 1. En ssh dans la vm, exécuter : sh install.sh
 
-## Explications du script :
+## Procédure d'update
+
+Après avoir récupérer les modifications distantes (sync sur le client github, ou git pull --rebase), lancer le script : sh update.sh
+
+## Explications des scripts :
 
 1. En ssh dans la VM, exécutez à la racine : `cat .env.example > .env`
 
