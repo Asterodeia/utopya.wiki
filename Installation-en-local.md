@@ -4,6 +4,10 @@
 
 1. Cloner le repository dans la machine virtuelle ainsi créée
 
+1. En ssh dans la vm, exécuter : sh install.sh
+
+## Explications du script :
+
 1. En ssh dans la VM, exécutez à la racine : `cat .env.example > .env`
 
 1. Lancer les commandes suivantes dans la VM :
@@ -12,8 +16,6 @@
 * `php artisan key:generate`
 * `php artisan config:clear`
 * `php artisan migrate:refresh --seed`
-
-## Problèmes rencontrés
 
 Warning: require(/home/vagrant/Dev/utopya/bootstrap/../vendor/autoload.php): failed to open stream: No such file or directory in /home/vagrant/Dev/utopya/bootstrap/autoload.php on line 17
 -> `composer install`
